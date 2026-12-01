@@ -11,9 +11,10 @@
 ### Основной функционал
 <img width="458" height="764" alt="image" src="https://github.com/user-attachments/assets/977e6688-1091-4e9d-965c-79ae5b6eefaa" />
 <img width="433" height="754" alt="image" src="https://github.com/user-attachments/assets/2479ce20-94e9-4960-bba2-80f2f26676ac" />
-<img width="435" height="758" alt="image" src="https://github.com/user-attachments/assets/8d27cb65-eacb-42fa-9b6e-c78bfb8e3224" />
-<img width="432" height="760" alt="image" src="https://github.com/user-attachments/assets/521f96c1-392c-4369-8c5d-4a45ffa7090e" />
-<img width="433" height="761" alt="image" src="https://github.com/user-attachments/assets/b68dce8f-7152-4886-bc0e-03f99974aa5a" />
+<img width="465" height="758" alt="image" src="https://github.com/user-attachments/assets/f1adacf6-9b48-46d2-800e-15f86db1eccc" />
+<img width="462" height="678" alt="image" src="https://github.com/user-attachments/assets/266fd9fd-f11c-4db0-b641-831db7475203" />
+<img width="464" height="759" alt="image" src="https://github.com/user-attachments/assets/256667ca-d2a3-4e3f-b4c0-10a4a0e0b881" />
+
 
 
 - База знаний. Выбор проблемы из списка и мгновенный вывод пошаговой инструкции. Предусмотрена возможность легкого редактирования текста инструкций.
